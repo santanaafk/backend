@@ -1,0 +1,7 @@
+br/com/findit/repository/UsuarioRepository.class
+br/com/findit/controller/AuthController.class
+br/com/findit/controller/InicioController.class
+br/com/findit/config/Configuracao.class
+br/com/findit/model/Usuario.class
+br/com/findit/util/SessaoUtil.class
+br/com/findit/FinditApplication.class
