@@ -1,0 +1,15 @@
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/FinditApplication.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/config/Configuracao.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/controller/AuthController.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/controller/InicioController.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/controller/ItemController.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/controller/PerfilController.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/controller/SolicitacaoController.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/model/Item.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/model/Solicitacao.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/model/Usuario.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/repository/ItemRepository.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/repository/SolicitacaoRepository.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/repository/UsuarioRepository.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/service/ItemService.java
+/home/luiz/codigos/back-end-projeto/Findit_Etapa_3/src/main/java/br/com/findit/util/SessaoUtil.java
